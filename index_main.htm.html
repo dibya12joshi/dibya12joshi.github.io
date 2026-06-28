@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dibya Joshi | Portfolio</title>
+    <meta name="description" content="Portfolio of Dibya Joshi, an IT Engineering Student & Full-Stack Developer. Showcasing coding, OJT projects, skills in Python, JS, C/C++, Java, and Jira.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Background Elements -->
+    <div class="blob-bg blob-1"></div>
+    <div class="blob-bg blob-2"></div>
+    <div class="blob-bg blob-3"></div>
+
+    <!-- Navigation Header -->
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                <span class="gradient-text">Dibya</span>Joshi
+            </a>
+            <nav class="nav-menu">
+                <a href="#about" class="nav-link">About</a>
+                <a href="#education" class="nav-link">Education</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#experience" class="nav-link">Experience</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+            <div class="nav-actions">
+                <button id="theme-toggle" class="theme-btn" aria-label="Toggle Theme">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+                <button class="mobile-menu-btn" aria-label="Toggle Navigation Menu">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Container -->
+    <main class="content-wrapper">
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section">
+            <div class="hero-content">
+                <div class="profile-container">
+                    <img src="profile.jpg" alt="Dibya Joshi Profile Photo" class="profile-avatar-img">
+                </div>
+                <div class="badge">
+                    <span class="pulse-dot"></span> Available for Opportunities
+                </div>
+                <h1 class="hero-title">
+                    Hi, I'm <span class="gradient-text animate-gradient">Dibya Joshi</span>
+                </h1>
+                <h2 class="hero-subtitle">
+                    IT Engineering Student & <span class="typing-text">Full-Stack Developer</span>
+                </h2>
+                <p class="hero-desc">
+                    Bridging frontend aesthetics with backend logic. Studying at Sagarmatha Engineering College, I specialize in full-stack development, structured coding languages, and Agile workflows.
+                </p>
+                <div class="hero-ctas">
+                    <a href="#contact" class="btn btn-primary">Let's Connect <i class="fa-solid fa-arrow-right"></i></a>
+                    <a href="#experience" class="btn btn-secondary">Explore Work</a>
+                </div>
+                <div class="social-links">
+                    <a href="https://github.com/dibya12joshi" target="_blank" class="social-icon" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                    <a href="https://linkedin.com/in/dibya-joshi" target="_blank" class="social-icon" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="https://facebook.com/search/top/?q=Dibya%20joshi" target="_blank" class="social-icon" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="https://instagram.com/divya_zoci" target="_blank" class="social-icon" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="mailto:diyankajoshi@gmail.com" class="social-icon" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+                </div>
+            </div>
+            
+            <!-- Terminal Simulator Box -->
+            <div class="hero-visual">
+                <div class="terminal-card glass-panel">
+                    <div class="terminal-header">
+                        <div class="terminal-dots">
+                            <span class="dot red"></span>
+                            <span class="dot yellow"></span>
+                            <span class="dot green"></span>
+                        </div>
+                        <div class="terminal-title">guest@dibya-joshi: ~</div>
+                        <div class="terminal-action-icons">
+                            <i class="fa-solid fa-window-minimize"></i>
+                            <i class="fa-solid fa-window-maximize"></i>
+                        </div>
+                    </div>
+                    <div class="terminal-body" id="terminal-output">
+                        <p class="terminal-welcome">Welcome to Dibya Joshi's Interactive Shell v1.0.0</p>
+                        <p class="terminal-tip">Type <span class="terminal-highlight">'help'</span> to see the list of available commands.</p>
+                        <br>
+                    </div>
+                    <div class="terminal-input-line">
+                        <span class="terminal-prompt">guest@dibya-joshi:~$</span>
+                        <input type="text" id="terminal-input" autocomplete="off" autofocus placeholder="Type command here...">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About & Education Section -->
+        <section id="about" class="section-padding">
+            <div class="section-header">
+                <h2 class="section-title">About Me</h2>
+                <div class="section-line"></div>
+                <p class="section-subtitle">A glimpse into my academic journey and focus areas</p>
+            </div>
+            
+            <div class="about-grid">
+                <div class="about-info glass-panel">
+                    <div class="info-header">
+                        <i class="fa-solid fa-user-graduate card-icon"></i>
+                        <h3>The Developer Journey</h3>
+                    </div>
+                    <p>
+                        I am an engineering student deeply passionate about solving problems through code. My journey started with a solid foundation in Information Technology, earning a **Diploma in IT**.
+                    </p>
+                    <p>
+                        Currently, I am pursuing my Bachelor's degree in IT Engineering, diving deep into both front-end animations/interfaces and robust backend architectures. I enjoy structuring databases, building RESTful services, and crafting responsive user designs.
+                    </p>
+                    <div class="highlight-box">
+                        <i class="fa-solid fa-quote-left"></i>
+                        <p>I believe code is not just about syntax; it's about solving real-world challenges systematically.</p>
+                    </div>
+                </div>
+
+                <div class="education-timeline glass-panel" id="education">
+                    <div class="info-header">
+                        <i class="fa-solid fa-graduation-cap card-icon"></i>
+                        <h3>Education</h3>
+                    </div>
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <div class="timeline-marker"></div>
+                            <div class="timeline-content">
+                                <span class="timeline-date">Current</span>
+                                <h4>Bachelor in IT Engineering</h4>
+                                <p class="timeline-institution">Sagarmatha Engineering College</p>
+                                <p class="timeline-detail">Affiliated with Tribhuwan University. Focusing on Advanced Software Engineering, Database Systems, and Network Architectures.</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-marker"></div>
+                            <div class="timeline-content">
+                                <span class="timeline-date">Completed</span>
+                                <h4>Diploma in Information Technology</h4>
+                                <p class="timeline-institution">CTEVT / Technical Board</p>
+                                <p class="timeline-detail">Built a robust foundation in Computer Networking, Database Management, and programming fundamentals.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="section-padding">
+            <div class="section-header">
+                <h2 class="section-title">My Skills</h2>
+                <div class="section-line"></div>
+                <p class="section-subtitle">The tools, languages, and technologies in my arsenal</p>
+            </div>
+
+            <div class="skills-grid">
+                <!-- Skill Category 1 -->
+                <div class="skill-category glass-panel">
+                    <div class="category-header">
+                        <i class="fa-solid fa-code icon-orange"></i>
+                        <h3>Languages</h3>
+                    </div>
+                    <div class="skill-list">
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>Python</span>
+                                <span>Intermediate</span>
+                            </div>
+                            <div class="progress-bar"><div class="progress" style="width: 75%"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>JavaScript</span>
+                                <span>Intermediate</span>
+                            </div>
+                            <div class="progress-bar"><div class="progress" style="width: 70%"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>C / C++</span>
+                                <span>Advanced</span>
+                            </div>
+                            <div class="progress-bar"><div class="progress" style="width: 85%"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>Java</span>
+                                <span>Intermediate</span>
+                            </div>
+                            <div class="progress-bar"><div class="progress" style="width: 65%"></div></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Skill Category 2 -->
+                <div class="skill-category glass-panel">
+                    <div class="category-header">
+                        <i class="fa-solid fa-laptop-code icon-purple"></i>
+                        <h3>Frontend & Backend</h3>
+                    </div>
+                    <div class="skill-list">
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>HTML5</span>
+                                <span>Advanced</span>
+                            </div>
+                            <div class="progress-bar"><div class="progress" style="width: 90%"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>CSS3 (Sass / Custom Layouts)</span>
+                                <span>Advanced</span>
+                            </div>
+                            <div class="progress-bar"><div class="progress" style="width: 85%"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>Node.js / Express</span>
+                                <span>Intermediate</span>
+                            </div>
+                            <div class="progress-bar"><div class="progress" style="width: 60%"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>Database (SQL / MongoDB)</span>
+                                <span>Intermediate</span>
+                            </div>
+                            <div class="progress-bar"><div class="progress" style="width: 70%"></div></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Skill Category 3 -->
+                <div class="skill-category glass-panel">
+                    <div class="category-header">
+                        <i class="fa-solid fa-screwdriver-wrench icon-cyan"></i>
+                        <h3>Workflow & Tools</h3>
+                    </div>
+                    <div class="skill-list">
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>Jira Software</span>
+                                <span>Advanced</span>
+                            </div>
+                            <div class="progress-bar"><div class="progress" style="width: 80%"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>Git & GitHub</span>
+                                <span>Intermediate</span>
+                            </div>
+                            <div class="progress-bar"><div class="progress" style="width: 75%"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>Agile / Scrum Methodologies</span>
+                                <span>Advanced</span>
+                            </div>
+                            <div class="progress-bar"><div class="progress" style="width: 85%"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>Software Development Life Cycle</span>
+                                <span>Intermediate</span>
+                            </div>
+                            <div class="progress-bar"><div class="progress" style="width: 80%"></div></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience & Projects Section -->
+        <section id="experience" class="section-padding">
+            <div class="section-header">
+                <h2 class="section-title">Experience & Projects</h2>
+                <div class="section-line"></div>
+                <p class="section-subtitle">Real-world coding and hands-on industrial experiences</p>
+            </div>
+
+            <div class="experience-container">
+                <!-- OJT Card -->
+                <div class="experience-card glass-panel">
+                    <div class="exp-header">
+                        <div class="exp-role">
+                            <span class="exp-badge">Industrial Training</span>
+                            <h3>6-Month OJT Project</h3>
+                            <p class="exp-organization"><i class="fa-solid fa-building"></i> Technology Solutions Partner</p>
+                        </div>
+                        <span class="exp-duration">6 Months Duration</span>
+                    </div>
+                    <div class="exp-body">
+                        <p>Completed intensive On-the-Job Training focusing on active project sprints. Contributed to building client-facing web components, backend database integration, and refining user interfaces.</p>
+                        <ul class="exp-tasks">
+                            <li><i class="fa-solid fa-circle-check"></i> Applied **Jira** for tracking task backlogs, resolving issues, and executing Agile sprints.</li>
+                            <li><i class="fa-solid fa-circle-check"></i> Developed scalable server endpoints in Python and integrated them with HTML5/CSS3 frontend forms.</li>
+                            <li><i class="fa-solid fa-circle-check"></i> Wrote unit tests and engaged in peer code reviews, ensuring code readability and efficiency.</li>
+                        </ul>
+                        <div class="exp-tags">
+                            <span class="tag">Agile</span>
+                            <span class="tag">Jira</span>
+                            <span class="tag">Python</span>
+                            <span class="tag">HTML/CSS</span>
+                            <span class="tag">Git</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Ongoing Projects Card -->
+                <div class="experience-card glass-panel">
+                    <div class="exp-header">
+                        <div class="exp-role">
+                            <span class="exp-badge badge-cyan">Full-Stack Development</span>
+                            <h3>Full-Stack Coding Practice</h3>
+                            <p class="exp-organization"><i class="fa-solid fa-code-branch"></i> Academic & Personal Projects</p>
+                        </div>
+                        <span class="exp-duration">Ongoing</span>
+                    </div>
+                    <div class="exp-body">
+                        <p>Continually refining backend and frontend development paradigms. Building side applications to implement complex database schemas, asynchronous programming, and microservices.</p>
+                        <ul class="exp-tasks">
+                            <li><i class="fa-solid fa-circle-check"></i> Practicing backend design using Python frameworks (Flask/Django) and Node.js.</li>
+                            <li><i class="fa-solid fa-circle-check"></i> Building responsive frontend user interfaces using modern styling features (Flexbox, Grid, CSS animations).</li>
+                            <li><i class="fa-solid fa-circle-check"></i> Practicing data structure fundamentals using C and C++ to write high-performance CLI utilities.</li>
+                        </ul>
+                        <div class="exp-tags">
+                            <span class="tag">JavaScript</span>
+                            <span class="tag">C++</span>
+                            <span class="tag">Database</span>
+                            <span class="tag">Full-Stack</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section-padding">
+            <div class="section-header">
+                <h2 class="section-title">Get In Touch</h2>
+                <div class="section-line"></div>
+                <p class="section-subtitle">Let's discuss opportunities, projects, or collaborations</p>
+            </div>
+
+            <div class="contact-wrapper">
+                <div class="contact-info glass-panel">
+                    <h3>Contact Information</h3>
+                    <p class="contact-text">Feel free to reach out to me via email or follow me on my social channels. I am always open to discussing new projects, creative ideas, or opportunities.</p>
+                    
+                    <div class="info-list">
+                        <div class="info-item">
+                            <i class="fa-solid fa-envelope"></i>
+                            <div>
+                                <span>Email</span>
+                                <a href="mailto:diyankajoshi@gmail.com">diyankajoshi@gmail.com</a>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="fa-solid fa-location-dot"></i>
+                            <div>
+                                <span>Location</span>
+                                <p>Kathmandu, Nepal</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="fa-solid fa-graduation-cap"></i>
+                            <div>
+                                <span>University</span>
+                                <p>Sagarmatha Engineering College, TU</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form glass-panel">
+                    <form id="portfolio-contact-form">
+                        <div class="form-group">
+                            <label for="name">Your Name</label>
+                            <input type="text" id="name" required placeholder="John Doe">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Your Email</label>
+                            <input type="email" id="email" required placeholder="john@example.com">
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" required placeholder="Collaboration Idea">
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" rows="5" required placeholder="Your message here..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary w-full">Send Message <i class="fa-solid fa-paper-plane"></i></button>
+                    </form>
+                    <div id="form-feedback" class="form-feedback-msg hide"></div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <p>&copy; 2026 Dibya Joshi. All rights reserved.</p>
+            <p>Designed with <i class="fa-solid fa-heart animate-heart"></i> & Code.</p>
+        </div>
+    </footer>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
